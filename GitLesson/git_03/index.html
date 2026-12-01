@@ -2,19 +2,44 @@
 <html lang="ja">
 <head>
   <meta charset="UTF-8">
-  <title>自己紹介</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>自己紹介 | 山田さくら</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- ここにヘッダーを追加（実習①） -->
-  <h1>山田 さくら</h1>
-  <p class="en">Sakura Yamada</p>
-  <h2>1. 自己紹介</h2>
-  <p>新潟出身。専門学校でITを専攻。</p>
-  <h2>2. 趣味</h2>
-  <ul><li>読書</li><li>スポーツ観戦</li></ul>
-  <h2>3. 今学んでいること</h2>
-  <ul><li>GitとGitHub</li><li>HTML</li></ul>
-  <footer><p><Satoru wada></p></footer>
+  <header class="site-header">
+    <p class="eyebrow">NIIGATA / STUDENT</p>
+    <h1>山田 さくら</h1>
+    <p class="en">Sakura Yamada</p>
+  </header>
+
+  <main class="profile">
+    <p class="intro">新潟出身。専門学校でITを専攻。</p>
+
+    <section class="profile-section" aria-labelledby="about-title">
+      <h2 id="about-title">1. 自己紹介</h2>
+      <p>新潟出身。専門学校でITを専攻。</p>
+    </section>
+
+    <section class="profile-section" aria-labelledby="hobby-title">
+      <h2 id="hobby-title">2. 趣味</h2>
+      <ul>
+        <li>読書</li>
+        <li>スポーツ観戦</li>
+      </ul>
+    </section>
+
+    <section class="profile-section" aria-labelledby="study-title">
+      <h2 id="study-title">3. 今学んでいること</h2>
+      <ul>
+        <li>GitとGitHub</li>
+        <li>HTML</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Sakura Yamada</p>
+  </footer>
 </body>
 </html>
