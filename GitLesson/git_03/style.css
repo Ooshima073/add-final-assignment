@@ -1,0 +1,70 @@
+:root {
+  color-scheme: light;
+  font-family: "Yu Gothic", "Hiragino Kaku Gothic ProN", Meiryo, sans-serif;
+  color: #263238;
+  background: #f5f7f2;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  line-height: 1.7;
+}
+
+.site-header {
+  padding: 3rem 1.5rem 2rem;
+  text-align: center;
+  background: #ffffff;
+}
+
+.eyebrow {
+  color: #52796f;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+}
+
+.site-header h1 {
+  margin: 0.5rem 0 0;
+  font-size: clamp(2rem, 6vw, 3rem);
+}
+
+.en {
+  margin: 0.25rem 0 0;
+  color: #66736e;
+}
+
+.profile {
+  width: min(100% - 2rem, 44rem);
+  margin: 2rem auto;
+}
+
+.intro {
+  margin: 0 0 1.5rem;
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.profile-section {
+  margin: 1.5rem 0;
+}
+
+.profile-section h2 {
+  padding-left: 0.75rem;
+  border-left: 4px solid #52796f;
+  font-size: 1.25rem;
+}
+
+.profile-section ul {
+  padding-left: 1.5rem;
+}
+
+.site-footer {
+  padding: 1.25rem;
+  color: #66736e;
+  text-align: center;
+  font-size: 0.875rem;
+}
