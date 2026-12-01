@@ -68,3 +68,17 @@ body {
   text-align: center;
   font-size: 0.875rem;
 }
+
+@media (max-width: 560px) {
+  .site-header {
+    padding: 2rem 1rem 1.5rem;
+  }
+
+  .profile {
+    margin: 1.5rem auto;
+  }
+
+  .profile-section h2 {
+    font-size: 1.1rem;
+  }
+}
