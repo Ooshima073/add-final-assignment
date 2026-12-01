@@ -50,6 +50,10 @@ body {
 
 .profile-section {
   margin: 1.5rem 0;
+  padding: 1.25rem 1.5rem;
+  border-radius: 0.75rem;
+  background: #ffffff;
+  box-shadow: 0 0.25rem 1rem rgb(38 50 56 / 8%);
 }
 
 .profile-section h2 {
